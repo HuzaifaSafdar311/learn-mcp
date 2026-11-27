@@ -1,0 +1,14 @@
+[
+  { "orgId": "org_a", "question": "maximum discount new customer", "expectedDocument": "discounts", "expectedLine": 1 },
+  { "orgId": "org_a", "question": "opened items return policy days", "expectedDocument": "returns", "expectedLine": 1 },
+  { "orgId": "org_a", "question": "credit terms invoice payment days", "expectedDocument": "credit", "expectedLine": 1 },
+  { "orgId": "org_a", "question": "bulk order volume discount", "expectedDocument": "discounts", "expectedLine": 2 },
+  { "orgId": "org_a", "question": "damaged shipment replacement", "expectedDocument": "returns", "expectedLine": 2 },
+  { "orgId": "org_a", "question": "office wifi password", "expectedDocument": "abstain", "expectedLine": 0 },
+  { "orgId": "org_b", "question": "maximum discount new customer", "expectedDocument": "discounts", "expectedLine": 1 },
+  { "orgId": "org_b", "question": "opened items return policy days", "expectedDocument": "returns", "expectedLine": 1 },
+  { "orgId": "org_b", "question": "credit terms invoice payment days", "expectedDocument": "credit", "expectedLine": 1 },
+  { "orgId": "org_b", "question": "bulk order volume discount", "expectedDocument": "discounts", "expectedLine": 2 },
+  { "orgId": "org_b", "question": "damaged shipment replacement", "expectedDocument": "returns", "expectedLine": 2 },
+  { "orgId": "org_b", "question": "staff lunch menu", "expectedDocument": "abstain", "expectedLine": 0 }
+]

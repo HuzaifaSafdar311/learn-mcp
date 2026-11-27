@@ -1,0 +1,81 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-15",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-22",
+  "ai": {
+    "binding": "AI"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "SETTINGS",
+      "id": "df303c12e8a142029e1cd19870a27570"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-auth",
+      "database_id": "1d3c72a4-c538-49e0-a4ca-5c346fd9886b",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "68bd902883ff4892a49927991bcb0f02",
+      "localConnectionString": "postgresql://postgres:postgres@localhost:5432/stockroom"
+    },
+    {
+      "binding": "HYPERDRIVE_ENTERPRISE",
+      "id": "68bd902883ff4892a49927991bcb0f02",
+      "localConnectionString": "postgresql://postgres:postgres@localhost:5432/stockroom_enterprise"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "USER_STATE",
+        "class_name": "UserState"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["UserState"]
+    }
+  ],
+  "queues": {
+    "producers": [
+      {
+        "binding": "ORDER_IMPORTS",
+        "queue": "order-imports"
+      },
+      {
+        "binding": "DOMAIN_EVENTS",
+        "queue": "domain-events"
+      }
+    ],
+    "consumers": [
+      {
+        "queue": "order-imports",
+        "max_batch_size": 10,
+        "max_retries": 3,
+        "dead_letter_queue": "order-imports-dlq"
+      },
+      {
+        "queue": "domain-events",
+        "max_batch_size": 20,
+        "max_retries": 3
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "name": "generate-sales-report",
+      "binding": "SALES_REPORT_WORKFLOW",
+      "class_name": "GenerateSalesReportWorkflow"
+    }
+  ]
+}

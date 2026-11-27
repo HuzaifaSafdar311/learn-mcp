@@ -1,0 +1,22 @@
+[
+  { "id": 1, "prompt": "Show our revenue and order KPIs for this month", "expectedWidget": "kpiCard", "expectedTool": "get_kpis" },
+  { "id": 2, "prompt": "What is our total revenue and average order value?", "expectedWidget": "kpiCard", "expectedTool": "get_kpis" },
+  { "id": 3, "prompt": "Show recent orders in a table", "expectedWidget": "ordersTable", "expectedTool": "list_orders" },
+  { "id": 4, "prompt": "List orders for customer cust_101", "expectedWidget": "ordersTable", "expectedTool": "list_orders" },
+  { "id": 5, "prompt": "Plot daily sales trend as a chart", "expectedWidget": "salesChart", "expectedTool": "get_sales_chart" },
+  { "id": 6, "prompt": "Show revenue by category bar chart", "expectedWidget": "salesChart", "expectedTool": "get_sales_chart" },
+  { "id": 7, "prompt": "Open a form to create a new order", "expectedWidget": "orderForm", "expectedTool": "create_order" },
+  { "id": 8, "prompt": "Let me submit a new order for cust_202", "expectedWidget": "orderForm", "expectedTool": "create_order" },
+  { "id": 9, "prompt": "Show status of my background sales report task", "expectedWidget": "taskStatus", "expectedTool": "get_report_status" },
+  { "id": 10, "prompt": "Track progress of report rep_42", "expectedWidget": "taskStatus", "expectedTool": "get_report_status" },
+  { "id": 11, "prompt": "Compare Q1 vs Q2 KPI summary cards", "expectedWidget": "kpiCard", "expectedTool": "get_kpis" },
+  { "id": 12, "prompt": "Display pending orders table", "expectedWidget": "ordersTable", "expectedTool": "list_orders" },
+  { "id": 13, "prompt": "Visualize weekly order volume", "expectedWidget": "salesChart", "expectedTool": "get_sales_chart" },
+  { "id": 14, "prompt": "Show interactive order entry form", "expectedWidget": "orderForm", "expectedTool": "create_order" },
+  { "id": 15, "prompt": "Check async report job progress", "expectedWidget": "taskStatus", "expectedTool": "get_report_status" },
+  { "id": 16, "prompt": "Show executive KPI snapshot", "expectedWidget": "kpiCard", "expectedTool": "get_kpis" },
+  { "id": 17, "prompt": "Filter orders table by fulfilled status", "expectedWidget": "ordersTable", "expectedTool": "list_orders" },
+  { "id": 18, "prompt": "Chart monthly sales growth", "expectedWidget": "salesChart", "expectedTool": "get_sales_chart" },
+  { "id": 19, "prompt": "Create order with form UI", "expectedWidget": "orderForm", "expectedTool": "create_order" },
+  { "id": 20, "prompt": "Monitor report task rep_99", "expectedWidget": "taskStatus", "expectedTool": "get_report_status" }
+]
